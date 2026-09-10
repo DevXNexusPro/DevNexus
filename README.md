@@ -215,21 +215,6 @@ While the project is open source, **access to the source code is currently provi
 - **Developer:** [SmartTeam](https://www.smart.sd)
 
 ---
-
-## 🙏 Contributors
-
-### ELTAYEB ALI (Fadie)
-**Founder & Lead Developer**
-
-Responsible for the overall architecture, product development, continuous improvement, and release management.
-
-### CoderX249
-Contributed valuable work toward the development and improvement of DevNexus.
-
-Special thanks to everyone who has contributed feedback, testing, ideas, and support to the project.
-
----
-
 ## 🧡 Built for Developers
 
 DevNexus is built to make local PHP/Laravel development easier, cleaner, and more productive by bringing the tools developers need into one integrated desktop environment.
