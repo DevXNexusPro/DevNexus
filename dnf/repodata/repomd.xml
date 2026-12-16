@@ -1,28 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <repomd xmlns="http://linux.duke.edu/metadata/repo" xmlns:rpm="http://linux.duke.edu/metadata/rpm">
-  <revision>1797432009</revision>
+  <revision>1797432542</revision>
   <data type="primary">
-    <checksum type="sha256">55766254e6e19634689b813149507d1a6235717f3342f6474b36044746b5552a</checksum>
-    <open-checksum type="sha256">cde6f6426966f7870fb61140d321104a34e2cbd062f085e6ca7a21005a63d34b</open-checksum>
-    <location href="repodata/55766254e6e19634689b813149507d1a6235717f3342f6474b36044746b5552a-primary.xml.zst"/>
-    <timestamp>1797432009</timestamp>
-    <size>917</size>
+    <checksum type="sha256">a7f890f9722fde437722b064fd0b045708e279cbb2db2d845e8d97487820780a</checksum>
+    <open-checksum type="sha256">00a0bb987f13be6c5810875f7609ecc6e3eba5d6e8acb9ffc3beef0e23350812</open-checksum>
+    <location href="repodata/a7f890f9722fde437722b064fd0b045708e279cbb2db2d845e8d97487820780a-primary.xml.gz"/>
+    <timestamp>1797432542</timestamp>
+    <size>886</size>
     <open-size>1832</open-size>
   </data>
   <data type="filelists">
-    <checksum type="sha256">b20f1c60cce6560176dd7d1b50f6a5e1c4d340b331a0207f9e342af059daf655</checksum>
+    <checksum type="sha256">ef75721e07bfc8476c64943cb31514dff3f7065ee9e93dcdff817e71ee196785</checksum>
     <open-checksum type="sha256">879dd7888e108344634e7c903471e5d0b03aa1724f3a3c04001603610c3fe5b4</open-checksum>
-    <location href="repodata/b20f1c60cce6560176dd7d1b50f6a5e1c4d340b331a0207f9e342af059daf655-filelists.xml.zst"/>
-    <timestamp>1797432009</timestamp>
-    <size>362</size>
+    <location href="repodata/ef75721e07bfc8476c64943cb31514dff3f7065ee9e93dcdff817e71ee196785-filelists.xml.gz"/>
+    <timestamp>1797432542</timestamp>
+    <size>355</size>
     <open-size>859</open-size>
   </data>
   <data type="other">
-    <checksum type="sha256">1b5494259e7374487769ed93cde3bccbefab45c9d12b94bcd0f0d5bf11a54d2e</checksum>
+    <checksum type="sha256">81473dd20654f90c83b8165242e573944354876a6cce0b221c999f747894fada</checksum>
     <open-checksum type="sha256">fedf0fb85376a441d5b2892aa1f287379b10eb2c9253f65b41da58cdfe00ccd6</open-checksum>
-    <location href="repodata/1b5494259e7374487769ed93cde3bccbefab45c9d12b94bcd0f0d5bf11a54d2e-other.xml.zst"/>
-    <timestamp>1797432009</timestamp>
-    <size>240</size>
+    <location href="repodata/81473dd20654f90c83b8165242e573944354876a6cce0b221c999f747894fada-other.xml.gz"/>
+    <timestamp>1797432542</timestamp>
+    <size>232</size>
     <open-size>289</open-size>
+  </data>
+  <data type="primary_db">
+    <checksum type="sha256">72d659ff3466333551ccfe6adca15f33e322c59cf870e08db328f46c9d99cd27</checksum>
+    <open-checksum type="sha256">9d8cdcfc20040d0ded6a773d72dacad38ecb4329ac442484332f36c3d8bcd911</open-checksum>
+    <location href="repodata/72d659ff3466333551ccfe6adca15f33e322c59cf870e08db328f46c9d99cd27-primary.sqlite.bz2"/>
+    <timestamp>1797432542</timestamp>
+    <size>2265</size>
+    <open-size>106496</open-size>
+    <database_version>10</database_version>
+  </data>
+  <data type="filelists_db">
+    <checksum type="sha256">c6edf2300e0d02941df4ed9351a1a7ae531bcedf6771a17b167a76e602850970</checksum>
+    <open-checksum type="sha256">d8bbc85e54fd26bfd13ce73307563698484ed5df18663f93c2e9500023f4dc9f</open-checksum>
+    <location href="repodata/c6edf2300e0d02941df4ed9351a1a7ae531bcedf6771a17b167a76e602850970-filelists.sqlite.bz2"/>
+    <timestamp>1797432542</timestamp>
+    <size>1058</size>
+    <open-size>28672</open-size>
+    <database_version>10</database_version>
+  </data>
+  <data type="other_db">
+    <checksum type="sha256">a90f481b9f88c711f2427f7b473452743a67b7aae3c4b1f3885c73ed6219dc75</checksum>
+    <open-checksum type="sha256">0492403ddbf42f76ecc7e5c232e99e2c9c8cef339f96e8ac266df570294503ca</open-checksum>
+    <location href="repodata/a90f481b9f88c711f2427f7b473452743a67b7aae3c4b1f3885c73ed6219dc75-other.sqlite.bz2"/>
+    <timestamp>1797432542</timestamp>
+    <size>672</size>
+    <open-size>24576</open-size>
+    <database_version>10</database_version>
   </data>
 </repomd>

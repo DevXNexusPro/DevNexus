@@ -1,31 +1,31 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Wed, 16 Dec 2026 14:33:56 +0000
+Date: Wed, 16 Dec 2026 14:49:02 +0000
 Description: DevNexus apt repository
 Label: DevNexus
 Origin: DevNexus
 Suite: stable
 MD5Sum:
- a26390d2aacc4d937d00ecfb11229557              183 Release
+ f6831dc4aeb988d3e8fd60b7a3062651              183 Release
  bf8bd3cc0c21211a5ffae05f29d924d8              885 main/binary-amd64/Packages
  7bc2221b59309a1ef092414a9709da22              561 main/binary-amd64/Packages.gz
  b77fe67e1dcdb57e7a9740005f29a4cf              885 main/binary-arm64/Packages
  df25a9ad2fc027ddeaa073780447e6d1              563 main/binary-arm64/Packages.gz
 SHA1:
- 31876288d1de99807e06137f4540550260e5a61a              183 Release
+ 60f1c88d6b7a3358fd91f63f8f1e10c5411bbdaa              183 Release
  791fe8f9b5d93e37d8e660e184b19456ec37471c              885 main/binary-amd64/Packages
  cfcaff82946ce517c5a84733024f200277baa163              561 main/binary-amd64/Packages.gz
  c2abcceb990e3f146eeaa724c6402914a4107ab5              885 main/binary-arm64/Packages
  3bedb02a233e4f4c0cc4eae4e56afb5f66e1cbf6              563 main/binary-arm64/Packages.gz
 SHA256:
- 32f99f85872e0774834f6008ac93df8aaea037b2c9639ddd8004f49ada9c4c90              183 Release
+ ebbfa0ac0d0363fe37f6dc3f9e76bccca0d567b936d731f216e41d397c25bc14              183 Release
  0bf45f840964adcd4029247b80c7c1c53db4fe1bb68fe5045ab3ff30d5c6181d              885 main/binary-amd64/Packages
  14b24135bc1ecc6d3fe5281e02a6d74e1834b76e6c1992363d686907cda23fb4              561 main/binary-amd64/Packages.gz
  2c035fa9d1734bdae85dc32ed1985cd623ded585335c350c6c9028ef317012ff              885 main/binary-arm64/Packages
  d8129e7bd5bd195c98a43025e8e88d72c8fc59e65a3d0673d340816d5f6aa596              563 main/binary-arm64/Packages.gz
 SHA512:
- e4b64c8d112ef60a0a66fb9c65aec1657be5ba76d90b27218eb2a54c63598db4e9fa969cacc7242225999a168fc50d4355fb31bb197ddff8c15f5c9745eaa016              183 Release
+ d2bd0e67670b5c60af77dd17a74abe15d91f6e7ba87003576f690ebd4dfdcf16d5f9546d3bedcda82ee4c445d62f82989e1518eb7ad1cc5909cccf3160d22127              183 Release
  3604ca39e6efb81c1da5395adc99db5605589f582a89e94f8935dec4a9d068bc400848698d313bf571c5db69f3be71a61e69028f89f601d686317b0950e75726              885 main/binary-amd64/Packages
  9e12cf5b1817f3f702a6063ef91539bbc6ccbe97eb914116926d5a0e81b0e49406885fd359f4869a80881309ed2dcb7874c1460077041887a80eea3a5423e973              561 main/binary-amd64/Packages.gz
  5da1e1b35906b72d9d7efeea4406ea88399be51dac44c875739d22112f738ed696baab8bafa829628d334bfc59a7e39cd23b8a747adec8db3222b442acf3af5c              885 main/binary-arm64/Packages
