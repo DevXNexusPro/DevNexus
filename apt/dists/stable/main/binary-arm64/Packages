@@ -1,0 +1,17 @@
+Package: dev-nexus
+Version: 1.1.2
+Architecture: arm64
+Maintainer: SmartTeam <https://github.com/DevXNexusPro>
+Installed-Size: 53183
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0, libayatana-appindicator3-1, libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: ./DevNexus_1.1.2_arm64.deb
+Size: 19315996
+MD5sum: 777bff184456eb82cc204c543500b039
+SHA1: d19758149867196b5761a35cb4a46ae3db688dac
+SHA256: 1facd78a755c92dcbff51eefdf618f3463f29fa0c487c07c1a2c53847872f3cb
+Section: devel
+Priority: optional
+Homepage: https://github.com/DevXNexusPro/DevNexus
+Description: Local PHP/Laravel development environment
+ DevNexus is a complete local development environment for PHP and Laravel. It provides easy management of PHP versions (via NVM), Caddy web server, hosts file, and site management — all in one modern, cross-platform desktop application for Linux, macOS, and Windows.
+

@@ -1,0 +1,13 @@
+# DevNexus DNF repository (Fedora / RHEL / derivatives)
+# Install with:
+#   sudo cp devnexus.repo /etc/yum.repos.d/devnexus.repo
+#   sudo dnf install dev-nexus
+# The repository is generated and signed-metadata refreshed on every
+# release by .github/workflows/store-publish.yml (job: publish-repos).
+[devnexus]
+name=DevNexus
+baseurl=https://devxnexuspro.github.io/DevNexus/dnf/
+enabled=1
+gpgcheck=0
+repo_gpgcheck=0
+type=rpm
