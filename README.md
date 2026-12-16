@@ -17,3 +17,13 @@ sudo curl -fsSL -o /etc/yum.repos.d/devnexus.repo \
   https://devxnexuspro.github.io/DevNexus/devnexus.repo
 sudo dnf install dev-nexus
 ```
+
+## Arch Linux (devnexus repo)
+
+```bash
+# /etc/pacman.conf:
+# [devnexus]
+# SigLevel = Never
+# Server = https://devxnexuspro.github.io/DevNexus/arch/$arch
+sudo pacman -Sy devnexus
+```
