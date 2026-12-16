@@ -1,5 +1,11 @@
 # DevNexus
 
+[![devnexus](https://snapcraft.io/devnexus/badge.svg)](https://snapcraft.io/devnexus)
+
+```bash
+sudo snap install devnexus
+```
+
 ## تطوير PHP/Laravel محليًا، أصبح أبسط
 
 **DevNexus** هو تطبيق سطح مكتب متعدد المنصات مصمم لتبسيط عملية تطوير PHP وLaravel محليًا.
@@ -187,8 +193,11 @@ DevNexus هو تطبيق سطح مكتب متعدد المنصات، ويوفر 
 
 <p align="center">
 
-  <a href="https://snapcraft.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Snap%20Store-Coming%20Soon-e95420?style=for-the-badge&logo=snapcraft&logoColor=white" alt="Snap Store - Coming Soon">
+  <a href="https://snapcraft.io/devnexus">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://snapcraft.io/ar/dark/install.svg">
+      <img alt="احصل عليه من Snap Store" src="https://snapcraft.io/ar/light/install.svg">
+    </picture>
   </a>
 
   <a href="https://flathub.org/" target="_blank">
